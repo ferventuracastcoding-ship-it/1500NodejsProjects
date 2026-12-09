@@ -1,6 +1,4 @@
-
 "use strict";
-
 // ================================================
 // ASYNC NODE.JS MISSION CONTROL CENTER
 // 20 ROCKETS / ASYNC FUNCTIONS / PROMISES
